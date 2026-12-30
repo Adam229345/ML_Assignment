@@ -1,0 +1,25 @@
+{
+  "Ridge": {
+    "ridge__alpha": 0.14873521072935117
+  },
+  "Random Forest": {
+    "randomforestregressor__n_estimators": 100,
+    "randomforestregressor__min_samples_leaf": 20,
+    "randomforestregressor__max_features": 0.3,
+    "randomforestregressor__max_depth": 20
+  },
+  "LightGBM": {
+    "reg_lambda": 10,
+    "num_leaves": 31,
+    "n_estimators": 800,
+    "min_child_samples": 500,
+    "learning_rate": 0.1,
+    "colsample_bytree": 0.8
+  },
+  "CatBoost": {
+    "learning_rate": 0.02,
+    "l2_leaf_reg": 3,
+    "iterations": 600,
+    "depth": 8
+  }
+}
